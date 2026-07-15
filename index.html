@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHUY — Jesús Moreno</title>
+<meta name="description" content="Portafolio personal de Jesús Moreno (@CHUY). Desarrollo, ajedrez, freestyle, culturismo y armwrestling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<!-- Librería de Iconos (Phosphor Icons) en el Head -->
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav-mark">CHUY<span class="dot">.</span></a>
+  <nav class="nav-links">
+    <a href="#bio">Sobre mí</a>
+    <a href="#disciplinas">Disciplinas</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#ideas">Ideas</a>
+    <a href="#contacto" class="nav-cta">Contacto</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg-num">01</div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow reveal">Portafolio personal — 2026</p>
+      <h1 class="hero-title">
+        <span class="reveal-line"><span>CHUY</span></span>
+      </h1>
+      <!-- Tu nombre abajo en letras chicas -->
+      <p class="hero-name-sub reveal">Jesús Moreno</p> 
+      <p class="hero-sub reveal">Desarrollador · Ajedrecista · Freestyler · Fuerza.</p>
+      <div class="hero-actions reveal">
+        <a href="#proyectos" class="btn btn-solid">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-ghost">Hablemos</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="hero-photo-frame">
+        <img src="image_sin_marca.png" alt="Jesús Moreno, @CHUY">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section class="bio" id="bio">
+  <div class="section-head">
+    <p class="eyebrow reveal">/ 02 — Quién soy</p>
+    <h2 class="section-title reveal">Hey, soy Chuy.</h2>
+  </div>
+  <div class="bio-grid">
+    <p class="bio-text reveal">
+      Construyo soluciones a problemas en internet y me pongo a prueba fuera de la pantalla. Me llamo Jesús Moreno, pero el mundo me conoce como <strong>@CHUY</strong>. Soy desarrollador web y creador de contenido, entreno la mente y el cuerpo, algunas de las disciplinas que me definen son: <strong>ajedrez</strong>, <strong>freestyle</strong>, <strong>culturismo</strong> y <strong>armwrestling</strong>.
+      creo contenido y desarrollo productos web — desde landing pages
+      hasta plataformas interactivas — y en paralelo entreno la mente y el cuerpo, algunas de las
+      disciplinas que me definen y gustan son: <strong>ajedrez</strong>, <strong>freestyle</strong>,
+      <strong>culturismo</strong> y <strong>armwrestling</strong>.
+    </p>
+    <p class="bio-text-sm reveal">
+      Este espacio es mi ficha personal completa: lo que programo, lo que entreno y lo que
+      pienso. Se actualiza constantemente — es un work in progress, igual que yo.
+    </p>
+    
+    <!-- Redes Sociales de la sección Bio con Iconos -->
+    <div class="social-row reveal">
+      <a href="https://www.instagram.com/chuyyje" target="_blank" rel="noopener">
+        <i class="ph ph-instagram-logo"></i> Instagram
+      </a>
+      <a href="https://youtube.com/@chuyj.28282" target="_blank" rel="noopener">
+        <i class="ph ph-youtube-logo"></i> YouTube
+      </a>
+      <a href="https://vt.tiktok.com/ZSXkXPksh/" target="_blank" rel="noopener">
+        <i class="ph ph-tiktok-logo"></i> TikTok
+      </a>
+    </div>
+  </div>
+
+  <!-- SIGNATURE STAT CARD -->
+  <div class="statcard reveal">
+    <div class="statcard-head">
+      <span class="statcard-label">FICHA / JUGADOR</span>
+      <span class="statcard-id">№ CHUY—01</span>
+    </div>
+    <div class="statcard-rows">
+      <div class="stat-row">
+        <span class="stat-sym">&lt;/&gt;</span>
+        <span class="stat-name">Código</span>
+        <span class="stat-bar"><span style="width:88%"></span></span>
+        <span class="stat-val">D</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-sym">♞</span>
+        <span class="stat-name">Ajedrez</span>
+        <span class="stat-bar"><span style="width:68%"></span></span>
+        <span class="stat-val">C</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-sym">💪</span>
+        <span class="stat-name">Fuerza</span>
+        <span class="stat-bar"><span style="width:78%"></span></span>
+        <span class="stat-val">T</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-sym">🎤</span>
+        <span class="stat-name">Freestyle</span>
+        <span class="stat-bar"><span style="width:72%"></span></span>
+        <span class="stat-val">A</span>
+      </div>
+    </div>
+</section>
+
+<!-- DISCIPLINAS -->
+<section class="disciplinas" id="disciplinas">
+  <div class="section-head">
+    <p class="eyebrow reveal">/ 03 — Disciplinas</p>
+    <h2 class="section-title reveal">Lo que me gusta.</h2>
+  </div>
+  <div class="disc-grid">
+
+    <article class="disc-card reveal">
+      <div class="disc-top">
+        <span class="disc-sym">♞</span>
+        <span class="disc-num">01</span>
+      </div>
+      <h3>Ajedrez</h3>
+      <p>Juego de información perfecta, sin azar: todo se decide por cálculo y estrategia.
+      Cada apertura es una declaración de intenciones; cada final, una lección de precisión.</p>
+      <ul class="disc-tags">
+        <li>Apertura</li><li>Medio juego</li><li>Final</li>
+      </ul>
+    </article>
+
+    <article class="disc-card reveal">
+      <div class="disc-top">
+        <span class="disc-sym">🎤</span>
+        <span class="disc-num">02</span>
+      </div>
+      <h3>Freestyle</h3>
+      <p>Improvisación pura sobre el beat. Velocidad mental, rima en tiempo real y control
+      escénico — el mismo cálculo del ajedrez, pero en voz alta y sin tiempo para pensar dos veces.</p>
+      <ul class="disc-tags">
+        <li>Punchlines</li><li>Flow</li><li>Batallas</li>
+      </ul>
+    </article>
+
+    <article class="disc-card reveal">
+      <div class="disc-top">
+        <span class="disc-sym">💪</span>
+        <span class="disc-num">03</span>
+      </div>
+      <h3>Culturismo</h3>
+      <p>Estrés adaptativo, nutrición y descanso. Ciclos de volumen y definición construidos
+      con paciencia — el cuerpo como proyecto de largo plazo, igual que cualquier producto bien hecho.</p>
+      <ul class="disc-tags">
+        <li>Volumen</li><li>Definición</li><li>Disciplina</li>
+      </ul>
+    </article>
+
+    <article class="disc-card reveal">
+      <div class="disc-top">
+        <span class="disc-sym">🤝</span>
+        <span class="disc-num">04</span>
+      </div>
+      <h3>Armwrestling</h3>
+      <p>Física de palancas y técnica antes que fuerza bruta. Top roll, hook y press — tres
+      ángulos, un objetivo: controlar la mano del rival antes que él controle la tuya.</p>
+      <ul class="disc-tags">
+        <li>Top roll</li><li>Hook</li><li>Press</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="proyectos" id="proyectos">
+  <div class="section-head">
+    <p class="eyebrow reveal">/ 04 — Proyectos</p>
+    <h2 class="section-title reveal">Lo que he construido.</h2>
+  </div>
+  <div class="proj-list" id="projList"><!-- inyectado por JS --></div>
+</section>
+
+<!-- IDEAS -->
+<section class="ideas" id="ideas">
+  <div class="section-head">
+    <p class="eyebrow reveal">/ 05 — Colección de ideas</p>
+    <h2 class="section-title reveal">Ideas que quiero desarrollar.</h2>
+    <p class="section-desc reveal">Un backlog abierto — cosas que quiero construir, grabar o probar. Se actualiza seguido.</p>
+  </div>
+  <div class="ideas-grid" id="ideasList"><!-- inyectado por JS --></div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <p class="eyebrow reveal">/ 06 — Contacto</p>
+  <h2 class="cta-title reveal">Construyamos<br>algo juntos.</h2>
+  
+  <!-- Redes Sociales de la sección de Contacto (Grandes) con Iconos -->
+  <div class="social-row social-row-lg reveal">
+    <a href="https://www.instagram.com/chuyyje" target="_blank" rel="noopener">
+      <i class="ph ph-instagram-logo"></i> Instagram
+    </a>
+    <a href="https://youtube.com/@chuyj.28282" target="_blank" rel="noopener">
+      <i class="ph ph-youtube-logo"></i> YouTube
+    </a>
+    <a href="https://vt.tiktok.com/ZSXkXPksh/" target="_blank" rel="noopener">
+      <i class="ph ph-tiktok-logo"></i> TikTok
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <span class="footer-mark">CHUY<span class="dot">.</span></span>
+    <nav class="footer-links">
+      <a href="#top">Inicio</a>
+      <a href="#bio">Sobre mí</a>
+      <a href="#disciplinas">Disciplinas</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#ideas">Ideas</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Chuy</span>
+    <span>Diseñado &amp; construido por Jesús Moreno</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
